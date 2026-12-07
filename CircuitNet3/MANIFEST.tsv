@@ -1,0 +1,5 @@
+# Hugging Face SKLP-EDA-LAB/CircuitNet3.0 revision 5683d95097bb27bb380f135101d7da6991025557
+path	bytes	sha256	check	stored_as
+.gitattributes	2504	9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb	git-oid-verified	-
+README.md	2103	03fb5ae8df20259927a23423de23c491efce0fd1f5e0fc986e15657ebdac8e23	git-oid-verified	HF_README.md
+circuitNetv3.zip	1032704519	feb9a5f6badb8d9d1f17583582bdb2afa407e2641c0500844e8d3e0747f80872	lfs-verified	circuitNetv3.zip.part00-part20
